@@ -215,7 +215,7 @@ python app.py
 Open your browser and visit:
 
 ```
-http://127.0.0.1:5000
+http://127.0.0.1:8080
 ```
 
 ---
@@ -230,19 +230,6 @@ http://127.0.0.1:5000
 - What is kidney disease?
 - Explain pneumonia.
 - What are the side effects of insulin?
-
----
-
-### Sample Response
-
-> Add a screenshot showing chatbot responses.
-
-Example:
-
-```
-screenshots/output.png
-```
-![alt text](image.png)
 
 ---
 
