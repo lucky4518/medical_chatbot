@@ -7,7 +7,7 @@ from src.graph import create_graph
 
 from langchain_pinecone import PineconeVectorStore
 from langchain_openai import ChatOpenAI
-from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler # <--- ADDED HERE
+from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler 
 
 from dotenv import load_dotenv
 

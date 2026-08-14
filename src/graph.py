@@ -44,7 +44,7 @@ def create_graph(llm, retriever):
     )
 
     workflow.add_node(
-        "generate",
+        "generate", 
         lambda state: generate_answer(state, llm)
     )
 
